@@ -1,5 +1,6 @@
 import type { NavLink, Skill, Experience, Project, ContactInfo, SocialLink } from './types';
 import { Github, Instagram, Linkedin, Mail, MapPin, Phone, Briefcase } from 'lucide-react';
+import React from 'react';
 
 export const navLinks: NavLink[] = [
   { name: 'About', hash: '#about' },
